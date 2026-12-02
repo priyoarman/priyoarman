@@ -2,7 +2,7 @@
 // Used by CosmicBackground.jsx: drawSunbeam(ctx, s, dt, time, sunPos).
 // It expects `s.net` (the eased cursor state) and stores its own state on `s.sunbeam`.
 
-// Light mode: sunlight pours out of the sky's sun (top-left) and slowly reaches out to the cursor,
+// Light mode: sunlight pours out of the sky's sun (top-left) and quickly reaches out to the cursor,
 // brightening everything between the sun and that point; it pulls back when the cursor leaves.
 const BEAM_SPREAD = 0.42; // sprite half-height as a fraction of beam length
 let beamSprite = null;
@@ -59,11 +59,11 @@ export function drawSunbeam(ctx, s, dt, time, sunPos) {
   const dx = C.tx - O.x;
   const dy = C.ty - O.y;
   const target = C.ta > 0 ? Math.hypot(dx, dy) : 0;
-  // slow reach: length and direction ease towards the cursor
-  B.len += (target - B.len) * (1 - Math.exp(-dt * (target > B.len ? 0.42 : 0.35)));
+  // quick but smooth reach: length and direction ease towards the cursor
+  B.len += (target - B.len) * (1 - Math.exp(-dt * (target > B.len ? 1.6 : 1.3)));
   if (C.ta > 0) {
     const a = Math.atan2(dy, dx);
-    B.ang += Math.atan2(Math.sin(a - B.ang), Math.cos(a - B.ang)) * (1 - Math.exp(-dt * 0.9));
+    B.ang += Math.atan2(Math.sin(a - B.ang), Math.cos(a - B.ang)) * (1 - Math.exp(-dt * 3));
   }
   const len = B.len;
   if (len < 4) return;

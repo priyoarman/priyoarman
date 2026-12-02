@@ -58,25 +58,6 @@ const slides = [
       "https://github.com/priyoarman/job-radar-dk/actions/workflows/pipeline.yml",
     githubLink: "https://github.com/priyoarman/job-radar-dk",
   },
-
-  // {
-  //   id: 5,
-  //   title: "Business Landing Page",
-  //   description:
-  //     "Features: Content migration, SEO, Performance tweaks, Deployment, Maintenance",
-  //   image: bsnLandingImg,
-  //   viewProjectLink: "https://aaveqrobotics.com/",
-  //   githubLink: "https://github.com/priyoarman/aaveqrobotics-website",
-  // },
-  // {
-  //   id: 6,
-  //   title: "Startup Landing Page",
-  //   description:
-  //     "Features: Simple landing page, Content management, Navigation, Theme toggler",
-  //   image: stpLandingImg,
-  //   viewProjectLink: "https://codepen.io/priyoarman/full/VYvBxyB",
-  //   githubLink: "https://codepen.io/priyoarman/pen/VYvBxyB",
-  // },
 ];
 
 const arrowButtonClass =

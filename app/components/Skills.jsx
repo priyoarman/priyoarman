@@ -103,18 +103,6 @@ const skillsList = [
       <FaAws className="text-2xl text-orange-400/80 mt-0.5 animate-[pulse_3s_infinite]" />
     ),
   },
-  /* {
-    name: "Azure",
-    icon: (
-      <VscAzure className="text-2xl text-sky-600 animate-[pulse_3s_infinite]" />
-    ),
-  },
-  {
-    name: "Kubernetes",
-    icon: (
-      <SiKubernetes className="text-2xl text-blue-600 animate-[spin_3s_infinite]" />
-    ),
-  }, */
   {
     name: "Docker",
     icon: (
@@ -133,18 +121,6 @@ const skillsList = [
       <FaGitAlt className="text-2xl text-orange-500/80 mt-0.5 animate-[pulse_3s_infinite]" />
     ),
   },
-  /* {
-    name: "HTML",
-    icon: (
-      <FaHtml5 className="text-2xl text-orange-500 animate-[pulse_3s_infinite]" />
-    ),
-  },
-  {
-    name: "CSS",
-    icon: (
-      <IoLogoCss3 className="text-2xl text-blue-600 animate-[pulse_3s_infinite]" />
-    ),
-  },*/
 ];
 
 export default function SkillsSection() {

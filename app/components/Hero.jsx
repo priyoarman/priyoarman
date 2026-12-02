@@ -141,14 +141,6 @@ export default function Hero() {
 
         <FadeIn delay={400}>
           <div className="flex flex-row gap-4 text-3xl pt-2">
-            {/* <a
-            href="https://facebook.com/me.priyo"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[27px] hover:text-blue-600  hover:scale-150 focus:scale-150 focus:text-blue-600 transition duration-300 ease-in-out cursor-pointer"
-          >
-            <FaFacebook />
-          </a> */}
             <a
               href="https://github.com/priyoarman"
               target="_blank"

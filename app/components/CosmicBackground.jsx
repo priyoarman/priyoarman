@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { drawSunbeam } from "./effects/sunbeam";
+import { drawPlanes } from "./effects/planes";
 
 const rand = (min, max) => min + Math.random() * (max - min);
 
@@ -793,7 +793,7 @@ export default function CosmicBackground() {
       // Cursor net: position and strength (0..1) eased toward their targets.
       net: { x: 0, y: 0, a: 0, tx: 0, ty: 0, ta: 0 },
       netNodes: null,
-      sunbeam: null,
+      planes: null,
       above: null,
       aboveAt: 0,
     };
@@ -841,7 +841,7 @@ export default function CosmicBackground() {
         N.a += (N.ta - N.a) * kFade;
         ctx.save();
         clipOutMarked(ctx, s, now);
-        if (isLight()) drawSunbeam(ctx, s, dt, now / 1000, sunPos);
+        if (isLight()) drawPlanes(ctx, s, dt);
         else drawNet(ctx, s, dt);
         ctx.restore();
       }
@@ -875,6 +875,7 @@ export default function CosmicBackground() {
         s.planets = null;
         s.clouds = null;
         s.netNodes = null;
+        s.planes = null;
         cancelIdle(idleId);
         if (!isLight()) prewarmSky();
       }
